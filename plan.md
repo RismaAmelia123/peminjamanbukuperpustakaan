@@ -1,0 +1,2 @@
+Ringkasan Aplikasi:
+Buatkan aplikasi dengan bahasa pemrograman java berbasis desktop dan database mysql. Bentuk kasus peminjaman buku perpustakaan dengan fitur login, CRUD buku/anggota/pustakawan, peminjaman, pengembalian, denda, lengkap dengan kode Java MVC penuh, struktur proyek, SQL table, dan cara menjalankan.
